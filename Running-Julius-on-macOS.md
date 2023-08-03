@@ -1,13 +1,41 @@
-To get the Caesar 3 files from the GOG or CD-ROM version of the game, either use the Caesar3Unpacker utility or extract the files yourself using the command line.
+## Installing Julius
 
-## Use Caesar3Unpacker
+To install Julius, follow these steps:
+
+1. Download the .dmg file from the [Releases page](Julius-release), or get a development version
+2. Open the file you downloaded, it will show a window with the Julius application
+3. Copy the application to a folder of your choice, for example the Applications folder
+
+## Running Julius
+
+Open the application you copied in the last step above. If you're running a recent version of macOS, you will get a dialog saying Julius can't be opened because it was created by an unidentified developer:
+
+1. Using Finder, browse to the folder where you copied `julius` to during installation
+2. Right-click on it and choose "open"
+3. You will be presented with similar-looking dialog, but this time there will be second button allowing you to run the application
+4. After that you will be able to start Julius without this trick
+
+Or: you can prevent this from happening by running the command: `xattr -d com.apple.quarantine ~/Downloads/julius*.dmg` before mounting the image (or `xattr -dr com.apple.quarantine /Applications/julius.app` (or wherever you installed it) after installing).
+
+## Installing Caesar 3 files
+
+The first time you start Julius, it will ask you for the location of your Caesar 3 installation.
+
+To get the files in your Mac, you have three options:
+
+- Copy the installation from a Windows machine, if you had installed the game there previously
+- If you have the GOG version or an old CD-ROM version of the game:
+  - [Use Caesar3Unpacker to install Caesar 3](#use-caesar3unpacker)
+  - [Extract the files manually using the command line](#extract-the-files-using-the-command-line) (requires more technical knowledge)
+
+### Use Caesar3Unpacker
 
 1. Download the latest version of [Caesar3Unpacker](https://github.com/bvschaik/caesar3unpacker/releases/latest), open it and follow the steps in the wizard
 2. Start Julius, and point the game to the folder that was just extracted
 
-## Extract the files using the command line
+### Extract the files using the command line
 
-### GOG: using InnoExtract
+#### GOG: using InnoExtract
 
 1. Install InnoExtract through [Homebrew](https://brew.sh/):
    ```
@@ -20,7 +48,7 @@ To get the Caesar 3 files from the GOG or CD-ROM version of the game, either use
    ```
 4. Start Julius, and point the game to the `app` folder that was just extracted
 
-### CD-ROM: using UnShield
+#### CD-ROM: using UnShield
 
 1. Install Unshield through [Homebrew](https://brew.sh/):
    ```
@@ -39,14 +67,3 @@ To get the Caesar 3 files from the GOG or CD-ROM version of the game, either use
    $ cp -r /Volumes/{CD}/Soundfx/* Exe/wavs
    ```
 5. Start Julius, and point the game to the `Exe` folder that was just extracted
-
-## Running Julius
-
-You may get a dialog saying Julius can't be opened because it was created by an unidentified developer:
-
-1. Locate `julius` in Applications folder (or wherever you installed it) using Finder
-2. Right-click on it and choose "open"
-3. You will be presented with similar-looking dialog, but this time there will be second button allowing you to run the application
-4. After that you will be able to start Julius without this trick
-
-Or: you can prevent this from happening by running the command: `xattr -d com.apple.quarantine ~/Downloads/julius*.dmg` before mounting the image (or `xattr -dr com.apple.quarantine /Applications/julius.app` (or wherever you installed it) after installing).
