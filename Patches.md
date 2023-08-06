@@ -6,7 +6,7 @@ Extract the contents of the zip file for your language to the folder where your 
 
 Note to Linux users: your file system is most likely case-sensitive, which may lead to duplicate files because one contains capital letters in the name and the other does not. Please take care when extracting and remove any old files with the same name as those in the zip file.
 
-## Downloads
+## Download patches
 
 If you don't see your game's language here, please open an [issue](https://github.com/bvschaik/julius/issues).
 
@@ -26,3 +26,16 @@ If you don't see your game's language here, please open an [issue](https://githu
 | [Swedish](https://github.com/bvschaik/julius-support/releases/download/patches/caesar3_update_swedish.zip) | Also contains fixes for å not displaying properly |
 | [Traditional Chinese](https://github.com/bvschaik/julius-support/releases/download/patches/caesar3_update_traditional_chinese.zip) | Required for compatibility with Julius: contains a better readable font |
 
+# Fan translations
+
+Julius offers the ability to add custom languages. Some dedicated people have translated the game into a language that wasn't originally supported. You can find these here.
+
+## Installation
+
+Extract the contents of the zip file for your language to the folder where your Caesar 3 installation is, it will create a new folder with the name of the language. In Julius, go to Options, then select the newly extracted language from the "Language" dropdown.
+
+## Download fan translations
+
+| Language | Notes |
+| -------- | ----- |
+| [Greek](https://github.com/bvschaik/julius-support/releases/download/translations/julius_translation_greek.zip) | By [GRW]Lolaki |
