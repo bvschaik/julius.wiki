@@ -38,5 +38,5 @@ Extract the contents of the zip file for your language to the folder where your 
 
 | Language | Notes |
 | -------- | ----- |
-| [Czech](https://github.com/bvschaik/julius-support/releases/download/translations/julius_translation_czech.zip) | By Pavel Plachý and Michael Juchelka |
+| [Czech](https://github.com/bvschaik/julius-support/releases/download/translations/julius_translation_czech.zip) (text only)<br>[Czech](https://github.com/bvschaik/julius-support/releases/download/translations/julius_translation_czech_full.zip) (full, including audio/video) | Texts by Pavel Plachý and Michael Juchelka, audo/video by Fénix ProDabing |
 | [Greek](https://github.com/bvschaik/julius-support/releases/download/translations/julius_translation_greek.zip) | By [GRW]Lolaki |
