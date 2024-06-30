@@ -1,4 +1,4 @@
-Julius provides a number of configuration settings that can fix bugs present in Caesar 3 and change the user interface a bit. You can access the configuration through the "Options" button on the main menu.
+Julius provides a number of configuration settings that can fix bugs present in Caesar 3 and change the user interface a bit. You can access the configuration through the "Options" button, on the main menu screen with the "Load saved game" and "Start new career" buttons.
 
 ## Display options
 
