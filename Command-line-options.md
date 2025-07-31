@@ -24,6 +24,14 @@ Julius supports some command-line options. Its usage is:
 
     Optional. Forces Julius to start in windowed mode
 
+* `--fullscreen` (since Julius 1.8.0)
+
+    Optional. Forces Julius to start in fullscreen mode
+
+* `--display ID` (since Julius 1.8.0)
+
+    Optional. Starts the game on the specified display. `ID` starts counting from 0.
+
 `[DATA_DIR]` Is the location of the Caesar 3 asset files.
 
 If `[DATA_DIR]` is not provided, Julius will try to load the asset files from the directory where it is installed.
