@@ -18,6 +18,6 @@ Alternatively, you can check the `Disable right click to drag the map` option to
 Julius still works on Windows XP, but the most recent version of SDL may not work. To use an older version of SDL that's known to work:
 
 1. Follow the general instructions for Windows
-2. Download [SDL 2.0.9](http://libsdl.org/release/SDL2-2.0.9-win32-x86.zip)
+2. Download [SDL 2.0.9](https://github.com/libsdl-org/SDL/releases/download/release-2.0.9/SDL2-2.0.9-win32-x86.zip)
 3. Extract `SDL2.dll` from that zip file to the same folder where you installed Julius, overwriting the existing file
 4. Run Julius
