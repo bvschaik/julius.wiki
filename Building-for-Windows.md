@@ -14,13 +14,13 @@ You have two main options in how you want to build Julius. You can either:
 
 2. Download the `SDL2` development library as a zip file:
 
-	* Open the [SDL2 download page](https://www.libsdl.org/download-2.0.php)
-    * In the section `Development Libraries`, select `SDL2-devel-2.0.16-VC.zip (Visual C++ 32/64-bit)`
+    * Open the [SDL2 release page](https://github.com/libsdl-org/SDL/releases/tag/release-2.32.8)
+    * In the section `Assets`, select `SDL2-devel-2.32.8-VC.zip`
 
 3. Download the `SDL2_mixer` development library as a zip file:
 
-	* Open the [SDL2_mixer download page](https://www.libsdl.org/projects/SDL_mixer/)
-    * In the section `Development Libraries`, select `SDL2_mixer-devel-2.0.4-VC.zip (Visual C++ 32/64-bit)`
+    * Open the [SDL2_mixer release page](https://github.com/libsdl-org/SDL_mixer/releases/tag/release-2.8.1)
+    * In the section `Assets`, select `SDL2_mixer-devel-2.8.1-VC.zip`
 
 4. Open Microsoft Visual Studio. Select `Clone or check out code`.
 
@@ -77,7 +77,7 @@ such as Visual Studio. However, it still requires that you install some programs
 MinGW-w64 and optionally Git.
 
 
-### Installing the prerequesite programs
+### Installing the prerequisite programs
 
 #### Installing MinGW-w64
 
@@ -174,13 +174,13 @@ Then, assuming you have already obtained the `SDL2` and `SDL2_mixer` libraries a
 
 1. Download the `SDL2` development library as a gzipped file:
 
-	* Open the [SDL2 download page](https://www.libsdl.org/download-2.0.php)
-    * In the section `Development Libraries`, select `SDL2-devel-2.0.16-mingw.tar.gz (MinGW 32/64-bit)`
+    * Open the [SDL2 release page](https://github.com/libsdl-org/SDL/releases/tag/release-2.32.8)
+    * In the section `Assets`, select `SDL2-devel-2.32.8-mingw.zip`
 
 2. Download the `SDL2_mixer` development library as a gzipped file:
 
-	* Open the [SDL2_mixer download page](https://www.libsdl.org/projects/SDL_mixer/)
-    * In the section `Development Libraries`, select `SDL2_mixer-devel-2.0.4-mingw.tar.gz (MinGW 32/64-bit)`
+    * Open the [SDL2_mixer release page](https://github.com/libsdl-org/SDL_mixer/releases/tag/release-2.8.1)
+    * In the section `Assets`, select `SDL2_mixer-devel-2.8.1-mingw.zip`
 
 3. Extract the `SDL2` and `SDL2_mixer` development libraries to `<work folder>\ext\SDL2`.
 
