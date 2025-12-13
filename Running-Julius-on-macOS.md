@@ -41,12 +41,14 @@ To get the files in your Mac, you have three options:
    ```
    $ brew install innoextract
    ```
-2. Download the Caesar 3 offline installer exe from GOG
-3. Extract the setup file to a new `app` folder:
-   ```
-   $ innoextract -m setup_caesar3_2.0.0.9.exe
-   ```
-4. Start Julius, and point the game to the `app` folder that was just extracted
+2. Download the Caesar 3 offline installer exe from GOG, you end up with a file like `setup_caesartm_3_1.0.1.0_(76354).exe`
+3. Run the following commands to extract the game files to a new `caesar3` directory:
+
+        $ mkdir caesar3
+        $ cd caesar3
+        $ innoextract -m ../setup_caesartm_3_1.0.1.0_\(76354\).exe
+
+4. Start Julius, and point the game to the `caesar3` folder that was just extracted
 
 #### CD-ROM: using UnShield
 
