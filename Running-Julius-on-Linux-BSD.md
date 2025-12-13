@@ -17,12 +17,14 @@ If you bought the GOG edition, you can download the offline installer exe, and u
 
 1. Build Julius or install using your package manager
 2. [Install](http://constexpr.org/innoextract/install) `innoextract` for your distribution
-3. Download the Caesar 3 offline installer exe from GOG
-4. Run the following command to extract the game files to a new `app` directory:
+3. Download the Caesar 3 offline installer exe from GOG, you end up with a file like `setup_caesartm_3_1.0.1.0_(76354).exe`
+4. Run the following commands to extract the game files to a new `caesar3` directory:
 
-        $ innoextract -m setup_caesar3_2.0.0.9.exe
+        $ mkdir caesar3
+        $ cd caesar3
+        $ innoextract -m ../setup_caesartm_3_1.0.1.0_\(76354\).exe
 
-5. Move the `julius` executable to the extracted `app` directory and run from there, OR run Julius
+5. Move the `julius` executable to the extracted `caesar3` directory and run from there, OR run Julius
    with the path to the game files as parameter:
 
         $ julius path-to-app-directory
