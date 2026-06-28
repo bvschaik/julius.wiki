@@ -11,4 +11,6 @@ The editor does not need to be in the same language of the game: you can have a 
 * [English](https://github.com/bvschaik/julius-support/releases/download/editor/caesar3_map_editor_english.zip)
 * [French](https://github.com/bvschaik/julius-support/releases/download/editor/caesar3_map_editor_french.zip)
 * [German](https://github.com/bvschaik/julius-support/releases/download/editor/caesar3_map_editor_german.zip)
+* [Italian](https://github.com/bvschaik/julius-support/releases/download/editor/caesar3_map_editor_italian.zip)
+* [Spanish](https://github.com/bvschaik/julius-support/releases/download/editor/caesar3_map_editor_spanish.zip)
 * [Russian](https://github.com/bvschaik/julius-support/releases/download/editor/caesar3_map_editor_russian.zip) (provided by eugenikus8)
